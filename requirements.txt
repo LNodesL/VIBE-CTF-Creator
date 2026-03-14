@@ -1,0 +1,3 @@
+# VIBE CTF — Challenge Generator
+# Python 3.6+ required. No third-party packages; generator uses only the standard library.
+# Install system deps for building: gcc (and optionally mingw-w64 for Windows .exe).
